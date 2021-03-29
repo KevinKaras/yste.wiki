@@ -29,8 +29,10 @@
 ### "/:listingId"
 * GET "/:listingId"
 * POST "/:listingId"
+* DELETE "/:listingId"
 
 ## Reviews
 ### "/:listingId/create-review"
 * GET "/:listingId/create-review"
 * POST "/:listingId/create-review"
+* DELETE "/:listingId/create-review"
