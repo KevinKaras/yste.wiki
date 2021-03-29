@@ -22,12 +22,11 @@
 * Logged out users will be prompted to log in if they want to leave reviews
 
  ### Reviews
-* All users will be able to read reviews of products 
+* All users will be able to read reviews of listings 
 * Logged out users cannot leave reviews
 * Logged out users that want to leave reviews will be prompted to log in / register
 * Logged in users can leave reviews 
 * Logged in users can delete their own reviews
-* 
 
 
 
