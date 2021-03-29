@@ -6,7 +6,7 @@
 *  Demo users can log in and test out the site.
 *  As a logged in user 
 
-## 4 Features
+## 3 Features
  ### Shopping Cart
 * Logged in users will be able to select listings to add to cart
 * Logged in users will be able to proceed to checkout with items in shopping cart
