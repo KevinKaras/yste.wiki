@@ -1,0 +1,6 @@
+# Routes
+
+## Home 
+### "/"
+* GET
+* POST
